@@ -1,0 +1,267 @@
+---
+import MainLayout from '../../layouts/main.astro';
+import Header from '../../components/header/index.astro';
+import Footer from '../../components/footer/index.astro';
+---
+
+<MainLayout>
+  <Header />
+
+    <!-- Mobile menu -->
+    <div class="cr-sidebar-overlay w-full h-screen hidden fixed top-[0] left-[0] bg-[#000000b3] z-[21]"></div>
+    <div id="cr_mobile_menu" class="cr-side-cart cr-mobile-menu transition-all duration-[0.5s] ease h-full p-[15px] fixed top-[0] bg-[#fff] z-[22] overflow-auto w-[400px] left-[-400px] max-[576px]:w-[300px] max-[576px]:left-[-300px] max-[420px]:w-[250px] max-[420px]:left-[-250px]">
+        <div class="cr-menu-title w-full mb-[10px] pb-[10px] flex flex-wrap justify-between border-b-[2px] border-solid border-[#e9e9e9]">
+            <span class="menu-title text-[18px] font-semibold text-[#64b496]">My Menu</span>
+            <button type="button" class="cr-close relative border-[0] text-[30px] leading-[1] text-[#999] bg-[#fff]">×</button>
+        </div>
+        <div class="cr-menu-inner">
+            <div class="cr-menu-content">
+                <ul>
+                    <li class="dropdown drop-list relative leading-[28px]">
+                        <span class="menu-toggle h-[48px] absolute top-[0] right-[0] z-[-1] flex justify-center items-center cursor-pointer bg-transparent"></span>
+                        <a href="javascript:void(0)" class="dropdown-list py-[12px] block capitalize text-[15px] font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Home</a>
+                        <ul class="sub-menu w-full mb-[0] p-[0] hidden min-w-auto opacity-[1]">
+                            <li class="relative leading-[28px]">
+                                <a href="index.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Grocery</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="demo-2.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Fashion</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="dropdown drop-list relative leading-[28px]">
+                        <span class="menu-toggle h-[48px] absolute top-[0] right-[0] z-[-1] flex justify-center items-center cursor-pointer bg-transparent"></span>
+                        <a href="javascript:void(0)" class="dropdown-list py-[12px] block capitalize text-[15px] font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Category</a>
+                        <ul class="sub-menu w-full mb-[0] p-[0] hidden min-w-auto opacity-[1]">
+                            <li class="relative leading-[28px]">
+                                <a href="shop-left-sidebar.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Shop Left sidebar</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="shop-right-sidebar.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Shop Right sidebar</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="shop-full-width.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Full Width</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="dropdown drop-list relative leading-[28px]">
+                        <span class="menu-toggle h-[48px] absolute top-[0] right-[0] z-[-1] flex justify-center items-center cursor-pointer bg-transparent"></span>
+                        <a href="javascript:void(0)" class="dropdown-list py-[12px] block capitalize text-[15px] font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">product</a>
+                        <ul class="sub-menu w-full mb-[0] p-[0] hidden min-w-auto opacity-[1]">
+                            <li class="relative leading-[28px]">
+                                <a href="product-left-sidebar.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">product Left sidebar</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="product-right-sidebar.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">product Right sidebar</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="product-full-width.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Product Full Width </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="dropdown drop-list relative leading-[28px]">
+                        <span class="menu-toggle h-[48px] absolute top-[0] right-[0] z-[-1] flex justify-center items-center cursor-pointer bg-transparent"></span>
+                        <a href="javascript:void(0)" class="dropdown-list py-[12px] block capitalize text-[15px] font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Pages</a>
+                        <ul class="sub-menu w-full mb-[0] p-[0] hidden min-w-auto opacity-[1]">
+                            <li class="relative leading-[28px]">
+                                <a href="about.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">About Us</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="contact-us.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Contact Us</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="cart.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Cart</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="checkout.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Checkout</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="track-order.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Track Order</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="wishlist.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Wishlist</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="faq.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Faq</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="login.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Login</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="register.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Register</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="policy.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Policy</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="dropdown drop-list relative leading-[28px]">
+                        <span class="menu-toggle h-[48px] absolute top-[0] right-[0] z-[-1] flex justify-center items-center cursor-pointer bg-transparent"></span>
+                        <a href="javascript:void(0)" class="dropdown-list py-[12px] block capitalize text-[15px] font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Blog</a>
+                        <ul class="sub-menu w-full mb-[0] p-[0] hidden min-w-auto opacity-[1]">
+                            <li class="relative leading-[28px]">
+                                <a href="blog-left-sidebar.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Left Sidebar</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="blog-right-sidebar.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Right Sidebar</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="blog-full-width.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Full Width</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="blog-detail-left-sidebar.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Detail Left Sidebar</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="blog-detail-right-sidebar.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Detail Right Sidebar</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="blog-detail-full-width.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Detail Full Width</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="dropdown drop-list relative leading-[28px]">
+                        <span class="menu-toggle h-[48px] absolute top-[0] right-[0] z-[-1] flex justify-center items-center cursor-pointer bg-transparent"></span>
+                        <a href="javascript:void(0)" class="dropdown-list py-[12px] block capitalize text-[15px] font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Element</a>
+                        <ul class="sub-menu w-full mb-[0] p-[0] hidden min-w-auto opacity-[1]">
+                            <li class="relative leading-[28px]">
+                                <a href="elements-products.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Products</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="elements-typography.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Typography</a>
+                            </li>
+                            <li class="relative leading-[28px]">
+                                <a href="elements-buttons.html" class="transition-all duration-[0.3s] ease-in-out pl-[20px] opacity-[0.8] text-[14px] py-[12px] block capitalize font-medium text-[#444] border-b-[1px] border-solid border-[#e9e9e9]">Buttons</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <section class="section-breadcrumb">
+        <div class="cr-breadcrumb-image w-full h-[70px] bg-[#e4f2ed] z-[0] relative flex items-center max-[576px]:h-[100px]">
+            <div class="container min-[1400px]:max-w-[1320px] min-[1200px]:max-w-[1140px] min-[992px]:max-w-[960px] min-[768px]:max-w-[720px] min-[576px]:max-w-[540px] w-full m-auto">
+                <div class="flex flex-wrap w-full">
+                    <div class="w-full px-[12px]">
+                        <div class="cr-breadcrumb-title flex items-center justify-between flex-row max-[576px]:flex-col">
+                            <h2 class="mb-[0] font-Manrope text-[19px] leading-[1] font-bold text-[#2b2b2d] max-[1200px]:text-[18px] max-[768px]:text-[17px] max-[576px]:mb-[5px] max-[576px]:text-[20px]">Blog Details</h2>
+                            <span class="font-Poppins text-[14px] leading-[1.3] font-medium text-[#7a7a7a] capitalize max-[992px]:mt-[4px]"> <a href="index.html" class="text-[#64b496]">Home</a> - Blog Details</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog-details -->
+    <section class="blog-details py-[100px] max-[1200px]:py-[70px]">
+        <div class="ex flex-wrap justify-between relative items-center mx-auto min-[1600px]:max-w-[1500px] min-[1400px]:max-w-[1320px] min-[1200px]:max-w-[1140px] min-[992px]:max-w-[960px] min-[768px]:max-w-[720px] min-[576px]:max-w-[540px]">
+            <div class="flex flex-wrap w-full mb-[-30px]">
+                <div class="min-[992px]:w-[25%] w-full px-[12px] mb-[30px]" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="600">
+                    <div class="cr-blog-sideview p-[24px] bg-[#fff] border-[1px] border-solid border-[#e9e9e9] rounded-[5px] sticky top-[30px]">
+                        <div class="cr-serch-box mb-[25px]">
+                            <form class="cr-search relative">
+                                <input class="search-input w-full h-[44px] pl-[20px] border-[1px] border-solid border-[#e9e9e9] rounded-[5px] outline-[0] max-[1200px]:pl-[8px]" type="text" placeholder="Search here...">
+                                <a href="javascript:void(0)" class="search-btn w-[44px] flex items-center justify-center bg-[#64b496] absolute right-[0] top-[0] bottom-[0] rounded-r-[5px]">
+                                    <i class="ri-search-line text-[14px] text-[#fff]"></i>
+                                </a>
+                            </form>
+                        </div>
+                        <div class="cr-blog-categories">
+                            <div class="blog-heading pb-[20px]">
+                                <h4 class="mb-[0] font-Poppins text-[16px] font-medium leading-[1] text-[#2b2b2d]">Category</h4>
+                            </div>
+                            <div class="cr-blog-categories-content pb-[30px]">
+                                <ul>
+                                    <li class="p-[12px] relative font-Poppins text-[14px] leading-[1] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] rounded-[5px] flex items-center max-[1200px]:text-[12px] max-[992px]:text-[14px] mb-[5px]">Milks & Dairies <span class="absolute right-[12px] text-[11px] font-Poppins text-[#7a7a7a] leading-[1]">( 45 )</span></li>
+                                    <li class="p-[12px] relative font-Poppins text-[14px] leading-[1] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] rounded-[5px] flex items-center max-[1200px]:text-[12px] max-[992px]:text-[14px] mb-[5px]">Sea Food <span class="absolute right-[12px] text-[11px] font-Poppins text-[#7a7a7a] leading-[1]">( 65 )</span></li>
+                                    <li class="p-[12px] relative font-Poppins text-[14px] leading-[1] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] rounded-[5px] flex items-center max-[1200px]:text-[12px] max-[992px]:text-[14px] mb-[5px]">Fresh Fruit <span class="absolute right-[12px] text-[11px] font-Poppins text-[#7a7a7a] leading-[1]">( 23 )</span></li>
+                                    <li class="p-[12px] relative font-Poppins text-[14px] leading-[1] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] rounded-[5px] flex items-center max-[1200px]:text-[12px] max-[992px]:text-[14px] mb-[5px]">Pet Food <span class="absolute right-[12px] text-[11px] font-Poppins text-[#7a7a7a] leading-[1]">( 76 )</span></li>
+                                    <li class="p-[12px] relative font-Poppins text-[14px] leading-[1] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] rounded-[5px] flex items-center max-[1200px]:text-[12px] max-[992px]:text-[14px]">Meat Food <span class="absolute right-[12px] text-[11px] font-Poppins text-[#7a7a7a] leading-[1]">( 34 )</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="cr-blog-recent">
+                            <div class="blog-heading mb-[20px]">
+                                <h4 class="mb-[0] font-Poppins text-[16px] font-medium leading-[1] text-[#2b2b2d]">Recent Post</h4>
+                            </div>
+                            <div class="cr-blog-recent-post mb-[30px] p-[12px] border-[1px] border-solid border-[#e9e9e9] rounded-[5px]">
+                                <div class="cr-blog-recent-image relative">
+                                    <img src="assets/img/blog/1.jpg" alt="blog-1" class="w-full rounded-[5px]">
+                                </div>
+                                <div class="cr-blog-recent-content mt-[12px] text-center">
+                                    <span class="font-Poppins text-[13px] text-[#64b496] leading-[2.5]">Sep 09, 2023</span>
+                                    <h4 class="mb-[0] pb-[5px] font-Poppins text-[14px] font-bold text-[#2b2b2d] leading-[1.2]">10 Tasty Organic Fruit choose</h4>
+                                    <p class="mb-[0] font-Poppins text-[#7a7a7a] leading-[1.75] text-[13px]">Lorem ipsum dolor consectetur adipisicing elit.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cr-blog-gallery">
+                            <div class="blog-heading mb-[20px]">
+                                <h4 class="mb-[0] font-Poppins text-[16px] font-medium leading-[1] text-[#2b2b2d]">Latest Gallery</h4>
+                            </div>
+                            <div class="cr-blog-instagram-image mb-[30px]">
+                                <div class="cr-blog-instagram-image-inner grid gap-y-[12px] gap-x-[12px]">
+                                    <a href="#">
+                                        <img src="assets/img/insta/1.jpg" alt="1" class="w-full h-full rounded-[5px]">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/img/insta/2.jpg" alt="2" class="w-full h-full rounded-[5px]">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/img/insta/3.jpg" alt="3" class="w-full h-full rounded-[5px]">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/img/insta/4.jpg" alt="4" class="w-full h-full rounded-[5px]">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/img/insta/5.jpg" alt="5" class="w-full h-full rounded-[5px]">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/img/insta/6.jpg" alt="6" class="w-full h-full rounded-[5px]">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cr-blog-tags">
+                            <div class="blog-heading mb-[20px]">
+                                <h4 class="mb-[0] font-Poppins text-[16px] font-medium leading-[1] text-[#2b2b2d]">Popular Tags</h4>
+                            </div>
+                            <div class="cr-blog-tags-inner">
+                                <ul class="cr-tags m-[-5px] p-[0] flex flex-wrap">
+                                    <li><a href="javascript:void(0)" class="transition-all duration-[0.3s] ease-in-out h-[32px] px-[15px] m-[5px] rounded-[5px] font-Poppins text-[14px] leading-[30px] bg-[#fff] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] inline-block capitalize hover:text-[#fff] hover:bg-[#64b496] hover:border-[#64b496]">Vegetables</a></li>
+                                    <li><a href="javascript:void(0)" class="transition-all duration-[0.3s] ease-in-out h-[32px] px-[15px] m-[5px] rounded-[5px] font-Poppins text-[14px] leading-[30px] bg-[#fff] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] inline-block capitalize hover:text-[#fff] hover:bg-[#64b496] hover:border-[#64b496]">juice</a></li>
+                                    <li><a href="javascript:void(0)" class="transition-all duration-[0.3s] ease-in-out h-[32px] px-[15px] m-[5px] rounded-[5px] font-Poppins text-[14px] leading-[30px] bg-[#fff] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] inline-block capitalize hover:text-[#fff] hover:bg-[#64b496] hover:border-[#64b496]">Meat Food</a></li>
+                                    <li><a href="javascript:void(0)" class="transition-all duration-[0.3s] ease-in-out h-[32px] px-[15px] m-[5px] rounded-[5px] font-Poppins text-[14px] leading-[30px] bg-[#fff] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] inline-block capitalize hover:text-[#fff] hover:bg-[#64b496] hover:border-[#64b496]">Cabbage</a></li>
+                                    <li><a href="javascript:void(0)" class="transition-all duration-[0.3s] ease-in-out h-[32px] px-[15px] m-[5px] rounded-[5px] font-Poppins text-[14px] leading-[30px] bg-[#fff] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] inline-block capitalize hover:text-[#fff] hover:bg-[#64b496] hover:border-[#64b496]">Organic food</a></li>
+                                    <li><a href="javascript:void(0)" class="transition-all duration-[0.3s] ease-in-out h-[32px] px-[15px] m-[5px] rounded-[5px] font-Poppins text-[14px] leading-[30px] bg-[#fff] text-[#7a7a7a] border-[1px] border-solid border-[#e9e9e9] inline-block capitalize hover:text-[#fff] hover:bg-[#64b496] hover:border-[#64b496]">juice</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="min-[992px]:w-[75%] w-full px-[12px] mb-[30px]" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="400">
+                    <div class="cr-blog-details">
+                        <div class="cr-blog-details-image relative mb-[30px]">
+                            <img src="assets/img/blog/blog-1.jpg" alt="blog-1" class="w-full rounded-[5px]">
+                        </div>
+                        <div class="cr-blog-details-content">
+                            <div class="cr-admin-date pb-[15px]">
+                                <span class="font-Poppins text-[15px] font-semibold leading-[2] text-[#7a7a7a]"><code class="font-Poppins text-[15px] font-semibold leading-[2] text-[#64b496] break-words">By Admin</code> / 07 Comment / Date - 09 ,09 ,2024</span>
+                            </div>
+                            <div class="cr-banner mb-[15px] text-center">
+                                <h2 class="font-Manrope text-[32px] font-bold text-[#2b2b2d] leading-[1.2] mb-[.5rem] max-[1200px]:text-[28px] max-[992px]:text-[25px] max-[768px]:text-[22px] text-left">Health Benefits of a Row food</h2>
+                            </div>
+                            <p class="text-[14px] font-Poppins text-[#7a7a7a] leading-[1.75] mb-[15px]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde mollitia
+                                nihil sunt
+                                reprehenderit natus, soluta officia iure enim itaque. Iste qui exercitationem et odit
+                                beatae debitis ratione molestiae quis atque.</p>
+                            <p class="text-[14px] font-Poppins text-[#7a7a7a] leading-[1.75]">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sed doloribus dolor odio nobis
+                                eum voluptatem laudantium magni veritatis sint! Aspernatur est quisquam modi laudantium.
+                                Assumenda neque vitae corrupti asperiores, quos vel aliquid hic nisi nostrum repellendus
+                                dolorem placeat vero odit.</p>
+                        </div>
+  <Footer />
+</MainLayout>
